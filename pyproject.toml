@@ -1,0 +1,22 @@
+[project]
+name = "medwaste-ai"
+version = "0.1.0"
+description = "Klasifikasi Jenis Limbah Medis Menggunakan CNN dan MobileNetV2"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "tensorflow>=2.17",
+    "streamlit>=1.50",
+    "numpy",
+    "pandas",
+    "pillow",
+    "scikit-learn",
+    "matplotlib",
+    "joblib",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "kagglehub"]
+
+[tool.pdm]
+distribution = false

@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.pdm-python
+cache/
+hasil_training.zip
+.ipynb_checkpoints/
